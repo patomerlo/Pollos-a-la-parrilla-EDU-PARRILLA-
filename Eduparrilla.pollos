@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDU-PARRILLA | El mejor pollo de San Vicente</title>
+    <style>
+        :root {
+            --rojo-parrilla: #bc2c1a;
+            --dorado-pollo: #f4a261;
+            --verde-whatsapp: #25d366;
+            --oscuro: #264653;
+            --crema: #fefae0;
+            --fondo-header: #3e2723;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--crema);
+            color: var(--oscuro);
+            line-height: 1.6;
+        }
+
+        /* --- Header --- */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('fondo-parrilla.jpg') center/cover, var(--fondo-header);
+            color: white;
+            padding: 60px 20px 100px 20px;
+            text-align: center;
+        }
+
+        .main-logo {
+            max-width: 220px;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 50%;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+            border: 6px solid white;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+        
+        .main-logo:hover { transform: scale(1.05) rotate(3deg); }
+
+        .header-subtitle {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--dorado-pollo);
+            font-weight: bold;
+            margin: 0;
+        }
+
+        /* --- Promo Card --- */
+        .promo-card {
+            background: white;
+            margin: -60px auto 40px;
+            width: 90%;
+            max-width: 550px;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            border-top: 8px solid var(--rojo-parrilla);
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .precio { 
+            font-size: 3rem; 
+            color: #2a9d8f; 
+            font-weight: 800; 
+            margin: 15px 0;
+        }
+
+        /* --- Botón WhatsApp con Animación --- */
+        @keyframes pulse-green {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: var(--verde-whatsapp);
+            color: white;
+            padding: 20px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            animation: pulse-green 2s infinite;
+            transition: background 0.3s;
+        }
+
+        /* --- Tabla de Menú --- */
+        .menu-table-container {
+            max-width: 500px;
+            margin: 0 auto 40px;
+            padding: 0 20px;
+        }
+
+        table {
+            width: 100%;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            border-collapse: collapse;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        th { background: var(--oscuro); color: white; padding: 15px; text-align: left; }
+        td { padding: 15px; border-bottom: 1px solid #eee; }
+        .td-precio { text-align: right; font-weight: bold; color: var(--rojo-parrilla); }
+
+        /* --- Testimonios --- */
+        .testimonials {
+            background-color: #f1f1f1;
+            padding: 50px 20px;
+        }
+
+        .testimonial-grid {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card-testimonio {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            font-style: italic;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        /* --- Info & Footer --- */
+        .info-section { padding: 50px 20px; text-align: center; background: white; }
+        .footer { background: var(--oscuro); color: white; padding: 40px; text-align: center; font-size: 0.9rem; }
+
+        @media (max-width: 600px) {
+            .precio { font-size: 2.2rem; }
+            header { padding-top: 40px; }
+            .promo-card { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="image_8.png" alt="Logo EDU-PARRILLA" class="main-logo">
+        <p class="header-subtitle">¡Sabor Auténtico a la Leña!</p>
+    </header>
+
+    <div class="promo-card">
+        <h2 style="color: var(--rojo-parrilla); margin: 0;">🔥 PROMO DESTACADA 🔥</h2>
+        <h3 style="margin: 10px 0;">Combo Pollo Completo</h3>
+        <p style="color: #555;">1 Pollo entero + Papas Fritas + Ensalada Fresca</p>
+        <p class="precio">$33.000</p>
+        <p><em>Marinado secreto asado a la leña y carbón.</em></p>
+        <a href="https://wa.me/5493516591116?text=Hola%20EDU-PARRILLA!%20Quiero%20pedir%20el%20Combo%20Pollo%20Completo." class="btn-whatsapp">¡Pedir por WhatsApp! 🍗</a>
+    </div>
+
+    <div class="menu-table-container">
+        <h2 style="text-align: center;">Nuestro Menú</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th style="text-align: right;">Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Medio Pollo con Fritas</td><td class="td-precio">$18.500</td></tr>
+                <tr><td>Porción de Vacío</td><td class="td-precio">$22.000</td></tr>
+                <tr><td>Gaseosa 1.5L</td><td class="td-precio">$3.800</td></tr>
+                <tr><td>Vino de la Casa</td><td class="td-precio">$5.200</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <section class="testimonials">
+        <h2 style="text-align: center; margin-bottom: 30px;">Clientes Felices</h2>
+        <div class="testimonial-grid">
+            <div class="card-testimonio">
+                <p>"El sabor a leña es único. Lo pedimos todos los domingos y nunca falla."</p>
+                <strong>— Ricardo G.</strong>
+            </div>
+            <div class="card-testimonio">
+                <p>"Excelente atención y el pollo súper jugoso. Las papas son 10/10."</p>
+                <strong>— Mariana S.</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <h2>¿Dónde estamos?</h2>
+        <p style="font-size: 1.2rem; font-weight: bold;">📍 Gorriti 1527, San Vicente, Córdoba</p>
+        <p>📞 Tel: 351 659 1116</p>
+        <hr style="width: 50px; border: 1px solid var(--dorado-pollo); margin: 25px auto;">
+        
+        <h3>Días de Atención</h3>
+        <p style="font-size: 1.4rem; font-weight: 800; color: var(--rojo-parrilla); letter-spacing: 1px;">
+            VIERNES • SÁBADOS • DOMINGOS
+        </p>
+        <p><em>¡Consultanos por feriados y pedidos especiales!</em></p>
+    </section>
+
+    <div class="footer">
+        <p><strong>EDU-PARRILLA</strong> - Pasión por las Brasas.</p>
+        <p>Seguinos en Instagram: <strong>@eduparrilla_oficial</strong></p>
+        <p style="opacity: 0.6; margin-top: 20px;">© 2026 - San Vicente, CBA.</p>
+    </div>
+
+</body>
+</html>
+
